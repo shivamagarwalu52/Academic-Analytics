@@ -1,0 +1,42 @@
+Name,Percentage,Grade
+Divya,94%,A
+Tanya,93%,A
+Ananya,93%,A
+Neha,92%,A
+Kavya,92%,A
+Riya,91%,A
+Pooja,90%,A
+Shalini,90%,A
+Priya,88%,B
+Meera,88%,B
+Arjun,88%,B
+Vikram,88%,B
+Isha,88%,B
+Aarav,88%,B
+Mohan,85%,B
+Preeti,84%,B
+Aditya,83%,B
+Simran,83%,B
+Sneha,82%,B
+Sachin,80%,B
+Ram,78%,B
+Nisha,78%,B
+Saurabh,77%,B
+Rohit,76%,B
+Rahul,76%,B
+Varun,73%,C
+Karan,72%,C
+Deepak,70%,C
+Ankit,69%,C
+Amit,67%,C
+
+Mean (maths),83.1
+Median (maths),85.0
+Mean (science),84.2
+Median (science),86.0
+Mean (sst),82.9
+Median (sst),84.5
+Mean (hindi),83.13333333333334
+Median (hindi),84.5
+Mean (english),82.63333333333334
+Median (english),82.5
